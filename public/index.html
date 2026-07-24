@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Do by Binta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="masthead-left">
+      <span class="mark">☰</span>
+      <h1>To Do by Binta</h1>
+    </div>
+    <div class="date" id="today"></div>
+  </header>
+
+  <p class="tagline">A running list. Add a line, cross it off.</p>
+
+  <form id="task-form" class="entry-row">
+    <input type="text" id="task-input" placeholder="Write a task and press enter…" autocomplete="off" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <div class="stats">
+    <span id="count-open">0 open</span>
+    <span class="dot">·</span>
+    <span id="count-done">0 done</span>
+  </div>
+
+  <ul id="task-list" class="ledger-list"></ul>
+
+  <p id="empty-state" class="empty-state">Nothing on the ledger yet. Add your first task above.</p>
+
+  <footer>
+    <button id="clear-done" type="button">Clear completed</button>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
